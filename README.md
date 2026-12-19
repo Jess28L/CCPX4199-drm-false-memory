@@ -196,11 +196,6 @@ Figure 2 shows the distribution of reaction times, our second behavioral measure
 the individual points in Figure 1). Studied words were judged fastest (median ≈ 0.89 s), while critical lures (≈ 1.08 s) and new words (≈ 1.13 s) 
 took longer. Critical lures had the widest spread of reaction times, which suggests participants were often less certain about them, even when they called them "old".
 
-## Limitations
-
-- The sample is very small (N = 4), so the results are descriptive and should not be generalized.
-- There is no "control lure" condition (lures of lists that were not studied), so the familiarity of the lure words themselves is not fully controlled.
-
 ## References
 
 - Deese, J. (1959). On the prediction of occurrence of particular verbal intrusions in immediate recall. *Journal of Experimental Psychology, 58*, 17–22.
